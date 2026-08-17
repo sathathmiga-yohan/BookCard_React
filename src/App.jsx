@@ -21,7 +21,7 @@ function App() {
           {
             title: "Ponniyin Selvan",
             author: "Kalki ",
-            description: "A historical fiction novel detailing the early life of Arulmozhivarman, who later became the great Chola Emperor Rajaraja Chola I.."
+            description: "A historical fiction novel detailing the early life of Arulmozhivarman"
           }
         ]}
       />
